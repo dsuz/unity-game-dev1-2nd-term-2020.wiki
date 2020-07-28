@@ -1,18 +1,19 @@
-- [[1st-week]] - 
+2Dシューティングゲームを作ります。
+
+- [[1st-week]] - オブジェクトの生成
 - [[2nd-week]] - 
 - [[3rd-week]] - 
 - [[4th-week]] - 
 - [[5th-week]] - 
 - [[6th-week]] - 
 
-参考ページ
-
+**参考ページ**
 
 - [【Unity 入門】全方位シューティングを作る 全26回](https://baba-s.hatenablog.com/entry/2018/04/01/190000)
 - [2Dシューティングゲーム](https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki) - 公式のチュートリアルだが、内容が古いところもあるので少し注意が必要です
 - [昨年度のテキスト](https://github.com/dsuz/unity-game-dev1-2019-2nd-term/wiki)
 
-その他の参考ページ
+**その他の参考ページ**
 
 - [ゲームジャンル別制作難易度](https://www.google.com/search?q=%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%AB+%E5%88%B6%E4%BD%9C+%E9%9B%A3%E6%98%93%E5%BA%A6)
 - [paiza C# 入門編](https://paiza.jp/works/cs/primer) - 演習だけやればよいです。
