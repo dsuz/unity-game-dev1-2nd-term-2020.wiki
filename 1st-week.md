@@ -25,10 +25,10 @@
 
 新しいシーンを作り、そこで作業します。新しいシーンを作ったらまず保存して名前をつけましょう。
 
-1. RetroSpaceShip 内にあるスプライト Spaceship_0 ~ Spaceship_3 をまとめて選び、シーンにドラッグ＆ドロップする
-2. Create New Animation ダイアログが開くので Player という名前をつけて保存する
-3. /Assets/Sprites/ に Spaceship_0 という Animation アセットと、今保存した Player という Animator Controller アセットがあるので、これらを /Assets/Animation フォルダの下に移動する
-4. Spaceship_0 という Animation アセットは "PlayerDefault" に名前を変更しておく
+1. RetroSpaceShip 内にあるスプライト **Spaceship_0 ~ Spaceship_3** をまとめて選び、シーンにドラッグ＆ドロップする
+2. **Create New Animation ダイアログ**が開くので PlayerDefault という名前をつけて保存する
+3. /Assets/Sprites/ に **Spaceship_0** という Animator Controller アセットと、今保存した **Player** という Animation アセットがあるので、これらを **/Assets/Animation フォルダの下に移動する**
+4. **Spaceship_0** という Animator Controller アセットは **"Player" に名前を変更しておく**
 5. シーンを実行してプレイヤーがアニメーションすることを確認する
 6. Sprite アセットを**まとめて**シーンにドラッグ＆ドロップすることで、Animation, Animator Controller アセットが作られ、Animator コンポーネントがアタッチされてアニメーションするようになる
    - これは自動的に行われるので仕組みを知る必要があるが、アニメーションについては話題として大きすぎるので次回（以降）に扱う
@@ -146,9 +146,9 @@ Player オブジェクトの SpaceShipController コンポーネント、Bullet 
 Player を作った時と同じ要領で以下のように敵を作る。
 
 1. RetroSpaceShip 内にあるスプライト Spaceship_4 ~ Spaceship_7 をまとめて選び、シーンにドラッグ＆ドロップする
-2. Create New Animation ダイアログが開くので Enemy という名前をつけて保存する
-3. /Assets/Sprites/ に Spaceship_4 という Animation アセットと、今保存した Enemy という Animator Controller アセットがあるので、これらを /Assets/Animation フォルダの下に移動する
-4. Spaceship_4 という Animation アセットは "EnemyDefault" に名前を変更しておく
+2. **Create New Animation ダイアログ**が開くので EnemyDefault という名前をつけて保存する
+3. /Assets/Sprites/ に **Spaceship_4** という Animator Controller アセットと、今保存した **EnemyDefault** という Animation アセットがあるので、これらを **/Assets/Animation フォルダの下に移動する**
+4. **Spaceship_4** という Animator Controller アセットは **"Enemy" に名前を変更しておく**
 5. シーンを実行して敵がアニメーションすることを確認する
 6. Spaceship_4 オブジェクトの名前を Enemy に変え、以下の設定をする
    - BoxCollider2D コンポーネントを追加し、**トリガー**に設定する
@@ -197,13 +197,12 @@ Player を作った時と同じ要領で以下のように敵を作る。
 
 以下のような機能を追加せよ。ただし次回にはスクリプトが上書きされることを考慮すること。
 
-1. EnemyController コンポーネントのコメント（注意）について確認し、理由を考えよ
-2. マウスの右ボタンを押しっぱなしにしている間、弾を連射するように処理を追加せよ
+1. マウスの右ボタンを押しっぱなしにしている間、弾を連射するように処理を追加せよ
 3. 効果音の素材（アセット）を探し、以下のようなタイミングで鳴らすように処理を追加せよ
    - 弾を発射する時
    - 弾が敵に当たった時
 4. 現状ではプレイヤーは画面外まで移動できてしまう。これをどうしたら防げるか考え、そのように修正せよ。
-5. BGM の素材（アセット）を探し、追加せよ
+5. BGM の素材（アセット）を探し、実行中に再生するように設定せよ
 
 # まとめ
 
