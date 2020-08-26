@@ -132,7 +132,7 @@ EnemyBulletController コンポーネントに「出現したタイミングで�
 3. シーンを実行して背景がスクロールすることを確認する
    1. スクロール速度を変えたい時は、Background Controller コンポーネントの Scroll Speed Y を調整する
 
-BackgroundController コンポーネントにスクロール処理が実装されている。
+BackgroundController コンポーネントにスクロール処理が実装されている。星空の画像は GIMP を使って作っている。作り方は [gimp 星空で検索する](https://www.google.com/search?q=gimp+%E6%98%9F%E7%A9%BA)と見つかる。
 
 ## 課題
 
