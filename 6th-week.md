@@ -81,8 +81,10 @@ Tilemap は Grid, Tlemap, Tilemap Renderer, Tilemap Collider 2D コンポーネ�
 
 ## 参考
 
-unity tilemap などで検索すれば使い方は見つかりますが、以下のページを参考としてあげておきます。
+unity tilemap などで検索すれば使い方は見つかりますが、以下を参考としてあげておきます。
 
+- Unity ゲームプログラミング・バイブル No. 10: Tilemap ダンジョン
+- Unity デザイナーズ・バイブル Part 3 - 02: Tilemap : 2D マップを効率よく作成できる
 - [さぁ、UnityのTilemapを始めよう！](https://qiita.com/RyotaMurohoshi/items/5c3cdd24b7e09bfd8ed3)
 - [タイルマップの基本的な使い方](https://baba-s.hatenablog.com/entry/2018/04/08/130000)
 
@@ -92,8 +94,9 @@ unity tilemap などで検索すれば使い方は見つかりますが、以下
 
 ## 参考
 
-unity timeline などで検索すれば使い方は見つかりますが、以下のページを参考としてあげておきます。
+unity timeline などで検索すれば使い方は見つかりますが、以下を参考としてあげておきます。
 
+- Unity デザイナーズ・バイブル Part 3 - 03: Timeline によるカットインアニメーションの作成
 - [タイムライン入門](https://yttm-work.jp/unity/unity_0037.html)
 - [Unityのタイムラインの基本的な使い方を総まとめ！最短でTimelineを使いこなす](https://light11.hatenadiary.com/entry/2018/09/18/235615)
 
@@ -109,6 +112,8 @@ unity timeline などで検索すれば使い方は見つかりますが、以�
 
 ## 参考
 
+- Unity ゲームプログラミング・バイブル No. 09: 2D ボーンアニメーション
+- Unity デザイナーズ・バイブル Part 3 - 01: 2D ボーンアニメーション
 - [2D Animation パッケージスターティングガイド](https://blogs.unity3d.com/jp/2018/11/09/getting-started-with-unitys-2d-animation-package/)
 - [2D Animation パッケージを使ってスケルタルアニメーションを作る](https://github.com/dsuz/unity-game-dev3-second-half/wiki/4th-term-1st-week#2d-animation-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%82%B9%E3%82%B1%E3%83%AB%E3%82%BF%E3%83%AB%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E4%BD%9C%E3%82%8B)
 - [Unity2018標準のボーンアニメーションでいらすとやを動かす](https://qiita.com/naninunenoy/items/54d0f3e9a4949a7cc696) - 2D IK パッケージについての解説もある
