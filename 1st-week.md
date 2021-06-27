@@ -11,7 +11,7 @@
 2. アセットをインポートする
    1. [2D Sprites pack](https://assetstore.unity.com/packages/essentials/asset-packs/2d-sprites-pack-73728)
    2. [1st_week_assets.unitypackage](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/raw/master/UnityPackages/1st_week_assets.unitypackage)
-3. 完成系を確認する
+3. 完成形を確認する
    - SampleShooting シーンを開いて実行する
    - 今回はこのシーンまでを作ります
    - このシーンのポイントは以下の通りです
